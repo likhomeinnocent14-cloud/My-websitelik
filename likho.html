@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malawi Vibes - New Malawian Music</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #121212; color: #fff; }
+        header { background: linear-gradient(to right, #1db954, #191414); padding: 2rem; text-align: center; }
+        nav { background: #1f1f1f; padding: 1rem; text-align: center; }
+        nav a { color: #fff; margin: 0 1rem; text-decoration: none; font-weight: bold; }
+        .hero { background: url('https://source.unsplash.com/random/1600x900/?malawi,africa') center/cover no-repeat; height: 60vh; display: flex; align-items: center; justify-content: center; text-align: center; position: relative; }
+        .hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); }
+        .hero-content { position: relative; z-index: 1; }
+        .section { padding: 4rem 2rem; max-width: 1200px; margin: 0 auto; }
+        .tracks { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+        .track-card { background: #1f1f1f; border-radius: 12px; overflow: hidden; transition: all 0.3s; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
+        .track-card:hover { transform: translateY(-10px); box-shadow: 0 10px 25px rgba(29, 185, 84, 0.3); }
+        .track-card img { width: 100%; height: 220px; object-fit: cover; }
+        .track-info { padding: 1.2rem; }
+        button { background: #1db954; color: white; border: none; padding: 12px 24px; border-radius: 50px; cursor: pointer; font-weight: bold; margin: 5px; }
+        button:hover { background: #1ed760; }
+        .download-btn { background: #ff9800; }
+        footer { background: #000; padding: 3rem 2rem; text-align: center; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🇲🇼 Malawi Vibes</h1>
+        <p>Stream & Download New Malawian Music 2026 🔥</p>
+    </header>
+    
+    <nav>
+        <a href="#featured">Featured</a>
+        <a href="#artists">Artists</a>
+        <a href="#playlist">Playlists</a>
+        <a href="#about">About</a>
+    </nav>
+    
+    <section class="hero">
+        <div class="hero-content">
+            <h2 style="font-size: 3rem; margin: 0;">Latest Malawi Bangers</h2>
+            <p style="font-size: 1.3rem;">Stream & Download Free / Legal Links</p>
+            <button onclick="alert('🔥 Playing latest hits...')">▶️ Play Now</button>
+        </div>
+    </section>
+    
+    <section id="featured" class="section">
+        <h2>Featured Tracks - Stream & Download</h2>
+        <div class="tracks">
+            <div class="track-card">
+                <img src="https://source.unsplash.com/random/300x220/?music" alt="Kathumba">
+                <div class="track-info">
+                    <h3>Eli Njuchi - Kathumba</h3>
+                    <p>Official Video + Stream</p>
+                    <button onclick="window.open('https://www.youtube.com/watch?v=d9vWnDCztAs', '_blank')">▶️ Watch</button>
+                    <button class="download-btn" onclick="window.open('https://www.justmalawi.com/', '_blank')">⬇️ Download</button>
+                </div>
+            </div>
+            
+            <div class="track-card">
+                <img src="https://source.unsplash.com/random/300x220/?afrobeat" alt="Trending">
+                <div class="track-info">
+                    <h3>Latest Hits 2026 Mix</h3>
+                    <p>Zeze Kingston, Kell Kay, Driemo...</p>
+                    <button onclick="window.open('https://open.spotify.com/playlist/1Sw3TEl1EOVoHo79tRXJRb', '_blank')">Spotify</button>
+                    <button class="download-btn" onclick="window.open('https://play.google.com/store/apps/details?id=com.audiomalawi.dafri', '_blank')">Download via AudioMalawi App</button>
+                </div>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem; font-size:0.9rem;">💡 More download links on sites like <a href="https://www.justmalawi.com/" target="_blank">JustMalawi</a> and <a href="https://amatizambiri.com/" target="_blank">Amati Zambiri</a></p>
+    </section>
+    
+    <section id="artists" class="section" style="background: #1f1f1f;">
+        <h2>Hot Artists</h2>
+        <ul style="list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+            <li style="background:#2a2a2a; padding: 1.5rem; border-radius: 10px; text-align:center;">Eli Njuchi</li>
+            <li style="background:#2a2a2a; padding: 1.5rem; border-radius: 10px; text-align:center;">Zeze Kingston</li>
+            <li style="background:#2a2a2a; padding: 1.5rem; border-radius: 10px; text-align:center;">Kell Kay</li>
+            <li style="background:#2a2a2a; padding: 1.5rem; border-radius: 10px; text-align:center;">Namadingo</li>
+            <li style="background:#2a2a2a; padding: 1.5rem; border-radius: 10px; text-align:center;">Driemo</li>
+        </ul>
+    </section>
+    
+    <section id="playlist" class="section">
+        <h2>Trending Playlist</h2>
+        <iframe style="border-radius:12px;" width="100%" height="400" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" src="https://open.spotify.com/embed/playlist/1Sw3TEl1EOVoHo79tRXJRb"></iframe>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 Malawi Vibes • Fan site • Support artists legally</p>
+        <p>Downloads go through official/free platforms. Always support original creators!</p>
+    </footer>
+</body>
+</html>
